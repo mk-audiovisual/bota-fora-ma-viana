@@ -2,7 +2,7 @@
 // Pente fino 2026-12-10: nome do cache e lista corrigidos (antes o
 // cache se chamava 'cartao-ponto-v2.0' e guardava arquivos de outro
 // sistema, e o fallback apontava para offline.html, que não existe).
-const CACHE_NAME = 'bota-fora-v5';
+const CACHE_NAME = 'bota-fora-v6';
 const urlsToCache = [
   './',
   './index.html',
